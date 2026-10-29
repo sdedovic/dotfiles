@@ -28,6 +28,7 @@
     supabase-cli
     tailscale
     circleci-cli
+    gh
     awscli2
     # aws-sam-cli
     steampipe

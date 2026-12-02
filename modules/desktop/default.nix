@@ -1,5 +1,4 @@
-{ ... }:
-{
+{pkgs, ...}: {
   imports = [
     ../common
 
@@ -10,5 +9,12 @@
     ./nvim.nix
     ./security.nix
     ./wtf
+  ];
+
+  home.packages = with pkgs; [
+    codex
+    claude-code
+    gh
+    scorecard
   ];
 }
